@@ -119,22 +119,6 @@ export const projects = [
     restricted: true,
   },
   {
-    id: 3,
-    company: "Bank NXT",
-    category: "BPM & T24 Integration",
-    title: "Banking BPM Services",
-    description:
-      "Tested end-to-end BPM workflows for Supplier Management and Cheque Management modules. Covered maker-checker approvals, cheque withdrawal requests, returned cases, cancellation rules, and full status transitions. Validated T24 integrations for account search, customer/account validation, payment initiation, and transaction processing. Supported UAT sessions with business users.",
-    stack: ["BPM Workflows", "T24 Integration", "UAT", "Maker-Checker", "Jira + Xray", "Manual Testing"],
-    github: null,
-    demo: null,
-    bgFrom: "#1e3a5f",
-    bgTo: "#2563eb",
-    logoText: "Bank NXT · BPM",
-    image: "/images/projects/bank-nxt.jpeg",
-    restricted: true,
-  },
-  {
     id: 4,
     company: "Pleny",
     category: "Mobile Application",
