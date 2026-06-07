@@ -21,7 +21,7 @@ export const personal = {
 export const about = {
   paragraphs: [
     "I'm a Software Quality Engineer specializing in banking API services, financial system integrations, and mobile application testing. My work bridges technical precision with business impact — ensuring that every API call, database transaction, and mobile user flow works exactly as intended.",
-    "With experience at Bank NXT and Faisal Islamic Bank of Egypt, I've validated mission-critical financial flows, performed enterprise migration testing, and built automation frameworks that increase coverage while reducing manual overhead.",
+    "With experience at Inspire for Solutions Development, Bank NXT, and Pleny, I've validated mission-critical financial flows, performed enterprise migration testing, and built automation frameworks that increase coverage while reducing manual overhead.",
     "I thrive in Agile environments, collaborating closely with developers, business analysts, and stakeholders to ship releases with confidence.",
   ],
   certifications: [
@@ -72,7 +72,7 @@ export const skills = [
 export const projects = [
   {
     id: 1,
-    company: "Faisal Islamic Bank of Egypt",
+    company: "Inspire for Solutions Dev",
     category: "Enterprise Migration",
     title: "ACE Migration Services",
     description:
@@ -137,43 +137,62 @@ export const projects = [
 
 export const experience = [
   {
-    company: "Bank NXT",
+    company: "Inspire for Solutions Development",
     type: "Full-time",
     role: "Software Quality Engineer",
-    period: "2024 — Present",
-    bullets: [
-      "Designed and executed test cases for API functionality, performance, and security",
-      "Performed manual API testing against business requirements and technical specs",
-      "Developed Postman automation scripts and JSON data files for reusable coverage",
-      "Collaborated with BAs and developers to align service behavior with expectations",
-      "Wrote traceable test cases for Supplier Management and Cheque Management BPM modules",
-      "Tested end-to-end BPM workflows: maker-checker approvals, cheque withdrawal, returned cases, cancellation rules, and status transitions",
-      "Validated T24 integrations: account search, customer/account validation, payment initiation, and transaction processing",
-      "Supported UAT sessions with business users to verify BPM workflows against operational requirements",
-    ],
-  },
-  {
-    company: "Faisal Islamic Bank of Egypt",
-    type: "Contract",
-    role: "QA Engineer — ACE Migration",
-    period: "2023 — 2024",
-    bullets: [
-      "Participated in ACE migration testing from IBM IIB to App Connect Enterprise",
-      "Validated 11 integration flows: GPI, Fawry, SMS, Calypso, Vasco, MQ, HTTP & more",
-      "Performed end-to-end database validation for schema integrity and stored procedures",
-      "Logged and tracked all issues using Jira and Xray",
+    period: "Nov 2024 — Present",
+    location: "Cairo, Egypt",
+    projects: [
+      {
+        name: "ACE Migration Services — Faisal International Bank (FIB)",
+        bullets: [
+          "Participated in ACE migration testing from IBM IIB to App Connect Enterprise",
+          "Manual testing of modules: GPI, Fawry, SMS, Generic Services, Calypso, IPN, Vasco, and IPN Preauth across MQ, HTTP, File, and Scheduler types",
+          "Focused on validating all possible scenarios and edge cases",
+          "Database validation ensuring every API request was accurately reflected in the database",
+          "Verified database schema, data integrity, and stored procedures functionality",
+          "Logged and tracked issues using Jira with Xray tool",
+        ],
+      },
+      {
+        name: "Banking API Services — Bank NXT",
+        bullets: [
+          "Wrote comprehensive test cases to validate functionality, performance, and security of various services",
+          "Conducted extensive manual testing of web services and APIs against business requirements and specifications",
+          "Developed automated test scripts using Postman to validate API requests and responses",
+          "Created JSON data files to reduce manual testing time and increase test coverage",
+          "Database validation for schema integrity and stored procedures",
+          "Collaborated with Business Analysts and Developers to align system behavior with business expectations",
+        ],
+      },
     ],
   },
   {
     company: "Pleny",
     type: "Part-time",
     role: "Software Quality Engineer — Mobile",
-    period: "2023",
+    period: "Sep 2025 — Present",
+    location: "Remote",
     bullets: [
-      "Tested iOS mobile features against Figma design specifications",
-      "Wrote detailed test cases for mobile user flows — functional, UI/UX, regression, API",
-      "Used Postman for backend validation, Datadog/Sentry for error monitoring",
-      "Managed full bug lifecycle in ClickUp from report to resolution",
+      "Testing mobile application functionality against Figma design specifications",
+      "Writing detailed test cases and performing manual testing for mobile features and user flows",
+      "Testing backend APIs using Postman to validate responses and data handling",
+      "Using Pulse for mobile testing and monitoring application behavior",
+      "Monitoring errors and performance issues using Datadog and Sentry",
+      "Reporting and tracking bugs using ClickUp, documenting issues until resolution",
+    ],
+  },
+  {
+    company: "Uniparticle",
+    type: "Internship",
+    role: "Front End Engineer Intern",
+    period: "Sep 2022 — Jun 2023",
+    location: "Cairo, Egypt",
+    bullets: [
+      "Worked as a Frontend Engineer intern using React and React Native",
+      "Gained hands-on experience in modern frontend technologies while contributing to projects",
+      "Learned best practices in development through mentorship from senior developers",
+      "Contributed to graduation project with guidance from company mentors",
     ],
   },
 ];
